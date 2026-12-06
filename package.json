@@ -1,0 +1,1 @@
+{"name":"neltratech","version":"0.1.0","private":true,"type":"module","engines":{"node":"22.x"},"scripts":{"check":"node --check public/app.js && node --check api/ml.js"}}
